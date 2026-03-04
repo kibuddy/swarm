@@ -6,3 +6,12 @@ repos:
         args:
           - --in-place
           - --aggressive
+          - --aggressive
+          - --aggressive
+  - repo: https://github.com/PyCQA/flake8
+    rev: 7.0.0
+    hooks:
+      - id: flake8
+        args:
+          - --max-line-length=120
+          - --extend-ignore=E501,W503
