@@ -81,6 +81,11 @@ pytest -v                   # Ausführliche Ausgabe
 - KEIN `gpt-4o` oder andere OpenAI-Modellnamen als Default verwenden
 - KEINE übermäßigen Abstraktionen – lieber 3 ähnliche Zeilen als eine vorzeitige Abstraktion
 
+## Umgebungsvariablen
+- `ANTHROPIC_API_KEY` – API-Key für Claude (Anthropic) – **erforderlich**
+- Die OpenAI-SDK wird als Client-Interface genutzt, der Key wird aber für Anthropic-Modelle verwendet
+- KEINE API-Keys im Code hardcoden – immer über Umgebungsvariablen laden
+
 ## Dependencies
 - **Runtime**: openai (>=1.33.0), numpy, requests, tqdm
 - **Dev**: pytest, pre-commit, instructor
